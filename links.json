@@ -8,6 +8,14 @@
     "category": "Инструменты"
   },
   {
+    "id": "Base Station",
+    "title": "Base Station Visualization v.1.1",
+    "url": "https://fobosns.github.io/Base-Station-Visualization-/",
+    "description": "Рисовалка БС.",
+    "icon": "📡",
+    "category": "Инструменты"
+  },
+  {
     "id": "calculator-years",
     "title": "Calculator Years",
     "url": "https://fobosns.github.io/Calculator_years/",
