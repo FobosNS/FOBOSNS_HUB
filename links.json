@@ -1,0 +1,18 @@
+[
+  {
+    "id": "normalizator",
+    "title": "Normalizator NS",
+    "url": "https://fobosns.github.io/Normalizator_NS/",
+    "description": "Нормализация и обработка данных.",
+    "icon": "🛠️",
+    "category": "Инструменты"
+  },
+  {
+    "id": "calculator-years",
+    "title": "Calculator Years",
+    "url": "https://fobosns.github.io/Calculator_years/",
+    "description": "Калькулятор расчёта периодов и лет.",
+    "icon": "🧮",
+    "category": "Инструменты"
+  }
+]
