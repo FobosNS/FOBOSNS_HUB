@@ -15,6 +15,14 @@
     "icon": "📡",
     "category": "Инструменты"
   },
+    {
+    "id": "telegram",
+    "title": "Telegram-contacts-exporter",
+    "url": "https://github.com/FobosNS/Telegram-contacts-exporter-by-FobosNS",
+    "description": "Экспорт контактов из телеграм - ссылка на приложение",
+    "icon": "📥",
+    "category": "Инструменты"
+  },
   {
     "id": "calculator-years",
     "title": "Calculator Years",
