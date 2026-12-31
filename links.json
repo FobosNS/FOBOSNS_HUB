@@ -23,6 +23,14 @@
     "icon": "📥",
     "category": "Инструменты"
   },
+      {
+    "id": "password",
+    "title": "Password Generator",
+    "url": "https://fobosns.github.io/password_generator/",
+    "description": "Генерация паролей в браузере",
+    "icon": "🔐",
+    "category": "Инструменты"
+  },
   {
     "id": "calculator-years",
     "title": "Calculator Years",
