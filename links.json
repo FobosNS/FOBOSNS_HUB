@@ -32,6 +32,14 @@
     "category": "Инструменты"
   },
   {
+    "id": "Converter VCF",
+    "title": "Converter VCF",
+    "url": "https://fobosns.github.io/normalaizer_vcf/",
+    "description": "Конвертер VFC в .txt, .csv",
+    "icon": "📇",
+    "category": "Инструменты"
+  },
+  {
     "id": "calculator-years",
     "title": "Calculator Years",
     "url": "https://fobosns.github.io/Calculator_years/",
