@@ -40,6 +40,14 @@
     "category": "Инструменты"
   },
   {
+    "id": "mcc search",
+    "title": "MCC code explorer",
+    "url": "https://fobosns.github.io/mcc_code_explorer/",
+    "description": "Поиск по мобильным кодам стран",
+    "icon": "🌍",
+    "category": "Инструменты"
+  },
+  {
     "id": "calculator-years",
     "title": "Calculator Years",
     "url": "https://fobosns.github.io/Calculator_years/",
