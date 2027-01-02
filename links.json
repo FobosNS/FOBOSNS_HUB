@@ -56,6 +56,14 @@
     "category": "Инструменты"
   },
   {
+    "id": "xlsx",
+    "title": "Cut_XLSX",
+    "url": "https://fobosns.github.io/Cut_xlsx_zvit/",
+    "description": "Разделение отчёта XLSX WAR",
+    "icon": "📊",
+    "category": "Инструменты"
+  },
+  {
     "id": "calculator-years",
     "title": "Calculator Years",
     "url": "https://fobosns.github.io/Calculator_years/",
