@@ -48,6 +48,14 @@
     "category": "Инструменты"
   },
   {
+    "id": "text",
+    "title": "Text Collector",
+    "url": "https://fobosns.github.io/text_collector/",
+    "description": "Объединение .txt файлов",
+    "icon": "📎",
+    "category": "Инструменты"
+  },
+  {
     "id": "calculator-years",
     "title": "Calculator Years",
     "url": "https://fobosns.github.io/Calculator_years/",
