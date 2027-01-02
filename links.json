@@ -35,7 +35,7 @@
     "id": "Converter VCF",
     "title": "Converter VCF",
     "url": "https://fobosns.github.io/normalaizer_vcf/",
-    "description": "Конвертер VFC в .txt, .csv",
+    "description": "Конвертер VCF в .txt, .csv",
     "icon": "📇",
     "category": "Инструменты"
   },
